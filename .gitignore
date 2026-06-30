@@ -1,0 +1,19 @@
+# Virtual environment
+backend/venv/
+venv/
+
+# Environment variables (NEVER commit .env)
+.env
+backend/.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.pytest_cache/
+
+# IDE
+.vscode/
+.idea/
+*.swp
