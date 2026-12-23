@@ -6,9 +6,9 @@ Paste a YouTube URL → Extract transcript → Generate organized study notes wi
 
 ---
 
-## 🎯 Project Status
+## Project Status
 
-**Backend: MVP Complete ✅**
+**Backend: MVP Complete **
 - FastAPI server with async streaming
 - YouTube transcript extraction
 - OpenAI note generation with real-time streaming
@@ -16,18 +16,18 @@ Paste a YouTube URL → Extract transcript → Generate organized study notes wi
 - Simple bearer token authentication
 - Full error handling and logging
 
-**Frontend: In Progress 🔨**
+**Frontend: In Progress **
 - React UI to display streaming notes
 - User registration/login
 - Note history and retrieval
 
-**Deployment: Not Started ⬜**
+**Deployment: Not Started **
 - Railway deployment setup
 - Production environment configuration
 
 ---
 
-## 🚀 Quick Start
+##
 
 ### Prerequisites
 
@@ -66,8 +66,8 @@ python main.py
 
 **Expected output:**
 ```
-🚀 Creating database tables...
-✅ Database initialized!
+Creating database tables...
+ Database initialized!
 INFO:     Uvicorn running on http://127.0.0.1:8000
 ```
 
@@ -82,7 +82,7 @@ This opens **Swagger UI** with interactive API documentation and a "Try it out" 
 
 ---
 
-## 📋 Architecture
+## Architecture
 
 ```
 ┌──────────────────────────────────────┐
@@ -117,7 +117,7 @@ This opens **Swagger UI** with interactive API documentation and a "Try it out" 
 
 ---
 
-## 📁 Project Structure
+##  Project Structure
 
 ```
 notetube/
@@ -295,7 +295,7 @@ Check if the server is running.
 
 ---
 
-## 🔑 Environment Variables
+## Environment Variables
 
 Create a `.env` file in `backend/` (don't commit this):
 
@@ -307,7 +307,7 @@ Get your key from: https://platform.openai.com/api-keys
 
 ---
 
-## 🗂️ Database Schema
+## Database Schema
 
 ### `users` table
 ```sql
@@ -344,7 +344,7 @@ CREATE TABLE notes (
 
 ---
 
-## 🛠️ Development
+##  Development
 
 ### Running Tests
 
@@ -383,7 +383,7 @@ This recreates the database from scratch.
 
 ---
 
-## 📦 Dependencies
+##  Dependencies
 
 ### Backend
 
@@ -405,7 +405,7 @@ pip install -r requirements.txt
 
 ---
 
-## 🚢 Deployment (Coming Soon)
+## Deployment (Coming Soon)
 
 ### Railway Deployment
 
@@ -428,9 +428,9 @@ pip install -r requirements.txt
 
 ---
 
-## 🗺️ Project Roadmap
+## Project Roadmap
 
-### Phase 1: Backend MVP ✅
+### Phase 1: Backend MVP 
 - [x] FastAPI server with async streaming
 - [x] YouTube transcript extraction (youtube-transcript-api)
 - [x] OpenAI note generation with streaming
@@ -468,7 +468,7 @@ pip install -r requirements.txt
 
 ---
 
-## 🤝 Contributing
+## Contributing
 
 This is an open-source project. Contributions welcome!
 
@@ -494,7 +494,7 @@ MIT License — see LICENSE file for details
 
 ---
 
-## 🆘 Troubleshooting
+## Troubleshooting
 
 ### "ModuleNotFoundError: No module named 'fastapi'"
 **Solution:** Activate your virtual environment
@@ -519,7 +519,7 @@ source venv/bin/activate
 
 ---
 
-## 📚 Resources
+## Resources
 
 - [FastAPI Documentation](https://fastapi.tiangolo.com/)
 - [SQLAlchemy ORM Tutorial](https://docs.sqlalchemy.org/)
@@ -535,7 +535,7 @@ Built by [Your Name] as an MVP for converting YouTube videos into study notes.
 
 ---
 
-## 📧 Support
+##  Support
 
 Found a bug? Have a suggestion?
 - Open an issue on GitHub
@@ -543,6 +543,6 @@ Found a bug? Have a suggestion?
 
 ---
 
-**Status:** Backend MVP complete. Ready for frontend development and user testing.
+**Status:** Backend MVP complete. 
 
-**Last updated:** January 2024
+
