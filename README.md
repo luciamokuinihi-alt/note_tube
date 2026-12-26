@@ -16,17 +16,6 @@ Paste a YouTube URL → Extract transcript → Generate organized study notes wi
 - Simple bearer token authentication
 - Full error handling and logging
 
-**Frontend: In Progress **
-- React UI to display streaming notes
-- User registration/login
-- Note history and retrieval
-
-**Deployment: Not Started **
-- Railway deployment setup
-- Production environment configuration
-
----
-
 ##
 
 ### Prerequisites
